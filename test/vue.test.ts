@@ -13,6 +13,8 @@ describe('vue tsconfig', () => {
           "jsx": "preserve",
           "jsxImportSource": "vue",
           "lib": [
+            // See https://github.com/vuejs/tsconfig/blob/main/tsconfig.dom.json#L5-L11.
+            //
             // Target ES2022 to align with Vite.
             // <https://vite.dev/config/build-options.html#build-target>
             // Support for newer versions of language built-ins are
