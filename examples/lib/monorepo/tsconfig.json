@@ -1,12 +1,10 @@
 {
-  "extends": "@lumirelle/tsconfig/ts",
-  "compilerOptions": {
-    "tsBuildInfoFile": "./node_modules/.tmp/tsconfig.node.tsbuildinfo",
-    // To get the benefits of your runtime, we use runtime-specific API types here.
-    "types": ["node"],
-    // Allow importing JavaScript files
-    "allowJs": true
-  },
-  // Your project files others than source & test files who are need type support
-  "include": ["scripts/**/*", "*.ts", "*.js"]
+  "references": [
+    { "path": "./a/tsconfig.lib.json" },
+    { "path": "./a/tsconfig.node.json" },
+    { "path": "./b/tsconfig.lib.json" },
+    { "path": "./b/tsconfig.node.json" },
+    { "path": "./tsconfig.node.json" }
+  ],
+  "files": []
 }
