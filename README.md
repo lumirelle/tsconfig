@@ -31,6 +31,12 @@ For _Vue_ projects.
 
 Specially, this config assumes you are using [Vite](https://vitejs.dev/) to build _Vue_ applications, so it limits the language level to **ES2022**, [to align with the default build target of Vite](https://github.com/vuejs/tsconfig/blob/main/tsconfig.dom.json#L11).
 
+### [`@lumirelle/tsconfig/react`](tsconfig.react.json)
+
+For _React_ projects.
+
+Specially, this config assumes you are using [Vite](https://vitejs.dev/) to build _React_ applications, so it limits the language level to **ES2022**, [to align with the default build target of Vite](https://github.com/vuejs/tsconfig/blob/main/tsconfig.dom.json#L11).
+
 ## Usage
 
 1. Install this package (also install the referenced types you may need):
