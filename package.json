@@ -4,7 +4,7 @@
   "version": "0.2.0",
   "packageManager": "nub@0.11.3",
   "description": "Lumirelle's opinionated TypeScript config",
-  "author": "Lumirelle <shabbyacc@outlook.com>",
+  "author": "Lumirelle <lumirelle@outlook.com>",
   "license": "MIT",
   "funding": "https://github.com/sponsors/lumirelle",
   "homepage": "https://github.com/lumirelle/tsconfig#readme",
