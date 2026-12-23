@@ -18,10 +18,12 @@
   "exports": {
     "./ts": "./tsconfig.ts.json",
     "./vue": "./tsconfig.vue.json",
+    "./react": "./tsconfig.react.json",
     "./package.json": "./package.json"
   },
   "files": [
     "internal",
+    "tsconfig.react.json",
     "tsconfig.ts.json",
     "tsconfig.vue.json"
   ],
