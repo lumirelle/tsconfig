@@ -38,7 +38,7 @@ Then update each `extends` field:
 | `@lumirelle/tsconfig/vue`   | `@lumirelle/code-style/vue`   |
 | `@lumirelle/tsconfig/react` | `@lumirelle/code-style/react` |
 
-Keep the rest of each `tsconfig.json`, such as `compilerOptions`, `include`, `exclude` and project references. See the [TypeScript Config guide](https://lumirelle.github.io/code-style/guide/typescript#migrating-from-lumirelle-tsconfig) for the full instructions.
+Keep the rest of each `tsconfig.json`, such as `compilerOptions`, `include`, `exclude` and project references. See the [Migrating from `@lumirelle/tsconfig`](https://lumirelle.github.io/code-style/guide/migrating-from-tsconfig) guide for the full instructions.
 
 ## Motivation
 
