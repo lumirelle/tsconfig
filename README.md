@@ -7,11 +7,38 @@
 [![Codecov][codecov-src]][codecov-href]
 [![License][license-src]][license-href]
 
+> [!IMPORTANT]
+>
+> This package has been merged into [`@lumirelle/code-style`](https://github.com/lumirelle/code-style) and is no longer maintained. See [Migrating to `@lumirelle/code-style`](#migrating-to-lumirellecode-style).
+
 > [!Caution]
 >
 > Since `0.1.0`, this package only supports _TypeScript_ 6.0 and above, if you are using older versions of _TypeScript_, please use `0.0.x` versions.
 
 Lumirelle's opinionated _TypeScript_ config.
+
+## Migrating to `@lumirelle/code-style`
+
+The standalone `@lumirelle/tsconfig` package has been merged into [`@lumirelle/code-style`](https://github.com/lumirelle/code-style), which is the single entry point for TypeScript configs. There is no compatibility layer or codemod, so update your dependency and `extends` paths together.
+
+Replace the dependency:
+
+```bash
+nub remove -D @lumirelle/tsconfig
+nub add -D @lumirelle/code-style
+```
+
+If you use pnpm, run `pnpm remove` and `pnpm add` with the same package names. For npm, use `npm uninstall` and `npm install`.
+
+Then update each `extends` field:
+
+| Previous                    | Replace With                  |
+| --------------------------- | ----------------------------- |
+| `@lumirelle/tsconfig/ts`    | `@lumirelle/code-style/ts`    |
+| `@lumirelle/tsconfig/vue`   | `@lumirelle/code-style/vue`   |
+| `@lumirelle/tsconfig/react` | `@lumirelle/code-style/react` |
+
+Keep the rest of each `tsconfig.json`, such as `compilerOptions`, `include`, `exclude` and project references. See the [TypeScript Config guide](https://lumirelle.github.io/code-style/guide/typescript#migrating-from-lumirelle-tsconfig) for the full instructions.
 
 ## Motivation
 
